@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-11-25T08:19:04-05:00</updated>
+  <updated>2026-11-26T08:36:07-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Thursday, November 26, 2026: Regulators clear SpaceX&#x27;s million-satellite data-center network, Google&#x27;s AI posts six math papers, and Dario Amodei pushes back on the &quot;free will&quot; charge</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-26/"/>
+    <link rel="enclosure" type="application/pdf" length="569712" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-26/si-sentinel-2026-11-26.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-11-26/</id>
+    <published>2026-11-26T08:00:00-05:00</published>
+    <updated>2026-11-26T08:36:07-05:00</updated>
+    <summary type="html">&lt;p&gt;The Federal Communications Commission (FCC) on Wednesday authorized SpaceX&#x27;s Starmind system, up to 1 million satellites built as data centers in orbit, with the first required in service by 2033. Elon Musk thanked FCC Chairman Brendan Carr and spent the night arguing that SpaceX&#x27;s lead in orbital AI is widening. SpaceX also pledged a share of its stock to every active Trump Account, and Musk said he would add one of his own.&lt;/p&gt;&lt;p&gt;Google Research posted six papers written by its Cogentic agent system, including a claimed proof about factoring large numbers, a problem that underpins much of internet encryption. The proofs have not yet been checked by outsiders. Tim Sweeney and Aravind Srinivas kept praising Gemini 4 Neon. Dario Amodei called an Axios report about his views &quot;absurd,&quot; and Mustafa Suleyman answered with Microsoft&#x27;s list of red lines for AI. Perplexity launched an archive of the web frozen by date, and Andrej Karpathy built a Civilization-style map of the US with Claude.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, November 25, 2026: OpenAI says matrix multiplication&#x27;s exponent is exactly 9/4, Gemini 4 Neon climbs the leaderboards, and Dell doubles its revenue on AI servers</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-25/"/>
