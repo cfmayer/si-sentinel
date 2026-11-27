@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-11-26T08:36:07-05:00</updated>
+  <updated>2026-11-27T08:23:54-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Friday, November 27, 2026: Gemini 4 Neon wins a &quot;sputnik moment&quot; endorsement, OpenAI&#x27;s faster pretraining curve gets a caveat, and Musk makes his SpaceX share gift annual</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-27/"/>
+    <link rel="enclosure" type="application/pdf" length="1305059" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-27/si-sentinel-2026-11-27.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-11-27/</id>
+    <published>2026-11-27T08:00:00-05:00</published>
+    <updated>2026-11-27T08:23:54-05:00</updated>
+    <summary type="html">&lt;p&gt;Thanksgiving slowed the feed but not the arguments. David Heinemeier Hansson said Google&#x27;s Gemini 4 Neon is now his default model for systems work and &quot;should be a real sputnik moment for everyone else in the industry,&quot; and Patrick Collison used it to build a chess tool that predicts how humans, not engines, will finish a game. The evaluation group METR walked back how it framed OpenAI&#x27;s data showing pretraining loss falling about seven times faster since early 2026, and Igor Babuschkin argued the jump partly reflects OpenAI catching up.&lt;/p&gt;&lt;p&gt;Elon Musk said he will give another SpaceX share to every American child every year, on top of the two shares pledged on Wednesday. Aaron Levie and Aravind Srinivas made the case for agents in services firms and the workplace. Nvidia&#x27;s Jensen Huang, back as CEO since Monday, drew a defense from Tim Sweeney and David Heinemeier Hansson after a report that US officials found no evidence the woman at the center of his scandal was directed by Chinese intelligence to spy on him.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Thursday, November 26, 2026: Regulators clear SpaceX&#x27;s million-satellite data-center network, Google&#x27;s AI posts six math papers, and Dario Amodei pushes back on the &quot;free will&quot; charge</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-26/"/>
