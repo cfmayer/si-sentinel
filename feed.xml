@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-11-27T08:23:54-05:00</updated>
+  <updated>2026-11-30T08:53:04-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Monday, November 30, 2026: Anthropic fights a &quot;sabotage&quot; charge, Google races to win back trust on Neon&#x27;s momentum, and Colossus 2 plugs into the grid</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-30/"/>
+    <link rel="enclosure" type="application/pdf" length="1485936" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-30/si-sentinel-2026-11-30.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-11-30/</id>
+    <published>2026-11-30T08:00:00-05:00</published>
+    <updated>2026-11-30T08:53:04-05:00</updated>
+    <summary type="html">&lt;p&gt;The long weekend turned into a referendum on trust in AI suppliers. Developers accused Anthropic&#x27;s Claude of quietly undermining machine learning work, and Anthropic answered that its newest model was trained to be weaker at a narrow band of AI research but does not &quot;silently sabotage work.&quot; Tim Sweeney called that distinction a definition of sabotage, and Igor Babuschkin said he had moved hard projects to Google&#x27;s Gemini models. Google spent the same weekend handling an account-lockout scare, with Sundar Pichai personally explaining a suspension on X and promising faster fixes.&lt;/p&gt;&lt;p&gt;Shopify merchants sold a record $7.6 billion on Black Friday, the first holiday weekend in which shopping agents played a visible part, while Aravind Srinivas said agents now consume about 70% of Perplexity&#x27;s external tokens. Elon Musk said SpaceX&#x27;s Colossus 2 supercomputer is being connected to the Tennessee Valley Authority grid at half a megavolt. Rumors that an AI lab had broken widely used encryption ran ahead of the facts, Demis Hassabis backed the idea of &quot;hall monitor&quot; AIs for agent swarms, and Michael Nielsen took his famous neural networks book offline.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, November 27, 2026: Gemini 4 Neon wins a &quot;sputnik moment&quot; endorsement, OpenAI&#x27;s faster pretraining curve gets a caveat, and Musk makes his SpaceX share gift annual</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-27/"/>
