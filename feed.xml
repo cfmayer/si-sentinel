@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-11-30T08:53:04-05:00</updated>
+  <updated>2026-12-01T08:27:43-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Tuesday, December 1, 2026: OpenAI and Anthropic ask for limits on superintelligence, Britain&#x27;s prime minister draws a &quot;line in the sand,&quot; and AI-found math dents confidence in post-quantum encryption</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-01/"/>
+    <link rel="enclosure" type="application/pdf" length="1761950" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-01/si-sentinel-2026-12-01.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-01/</id>
+    <published>2026-12-01T08:00:00-05:00</published>
+    <updated>2026-12-01T08:27:43-05:00</updated>
+    <summary type="html">&lt;p&gt;The fourth birthday of ChatGPT became the day the two leading American labs asked to be slowed down. Dario Amodei published the second part of his essay We Must Pace the Frontier, proposing five principles for AI legislation, including a speed limit on recursive self-improvement, and said Anthropic has delayed pretraining its next model by at least six weeks. Hours later Sam Altman and Greg Brockman proposed &quot;evolving limits on how smart superintelligence becomes relative to people.&quot; In London, Prime Minister Andy Burnham told Parliament that humans must always remain in control of AI, and Demis Hassabis and Mustafa Suleyman quickly endorsed him. Tim Sweeney and David Heinemeier Hansson answered that such rules would entrench incumbents.&lt;/p&gt;&lt;p&gt;Anthropic also released four papers on lattice cryptography, found with unreleased Claude models. One describes a quantum attack on the math behind two post-quantum standards that is far too costly to threaten them today but lowers long-term confidence in structured lattices. Vitalik Buterin responded with a plan for new cryptographic building blocks. Builders kept moving to Google&#x27;s Gemini 4 Neon as Google rewrote its Antigravity terms, Shopify merchants sold $18.1 billion over the holiday weekend, and Elon Musk said power for SpaceX&#x27;s planned Starbase supercomputer could reach 8 to 10 gigawatts.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, November 30, 2026: Anthropic fights a &quot;sabotage&quot; charge, Google races to win back trust on Neon&#x27;s momentum, and Colossus 2 plugs into the grid</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-11-30/"/>
