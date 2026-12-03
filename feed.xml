@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-02T08:25:07-05:00</updated>
+  <updated>2026-12-03T08:23:53-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Thursday, December 3, 2026: The NSA tells the country to move to post-quantum cryptography now, the biggest tech companies sign on, and the oldest bitcoin on record starts to move</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-03/"/>
+    <link rel="enclosure" type="application/pdf" length="1552602" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-03/si-sentinel-2026-12-03.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-03/</id>
+    <published>2026-12-03T08:00:00-05:00</published>
+    <updated>2026-12-03T08:23:53-05:00</updated>
+    <summary type="html">&lt;p&gt;The warning that cryptographers had been trading in hints for a week became official on Wednesday. The National Security Agency (NSA) told operators of the nation&#x27;s most sensitive networks to &quot;immediately accelerate&quot; their move to post-quantum cryptography, saying frontier AI companies had disclosed &quot;recent discoveries that impact the security of some cryptographic systems currently in use.&quot; Eight companies, among them Amazon, Anthropic, Apple, Google, Microsoft and OpenAI, backed the guidance in a rare joint statement. Elon Musk told his followers that &quot;older protocols are no longer secure,&quot; Sundar Pichai welcomed the industry &quot;coming together,&quot; and Vitalik Buterin objected that the field was being run on vagueposting instead of published results.&lt;/p&gt;&lt;p&gt;By Thursday morning, mining rewards from 2009 and 2010 that had not moved in nearly 17 years were being shifted to newer, safer address formats. Elsewhere, Perplexity described how it fought off an autonomous AI attacker, Jeff Dean&#x27;s Discovery Loop disclosed a $1.2 billion seed round, Google shipped Gemini 4 Live, and Bernie Sanders declared AI a national emergency on the Senate floor.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 2, 2026: Amazon releases a trillion-parameter open-weight model, Nvidia and SpaceX design a supercomputer for orbit, and the technology world mourns Warren Buffett</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-02/"/>
