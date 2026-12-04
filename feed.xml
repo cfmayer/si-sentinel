@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-03T08:23:53-05:00</updated>
+  <updated>2026-12-04T08:33:26-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Friday, December 4, 2026: Cloudflare pulls its post-quantum deadline forward two years, a leading cryptographer hears that P-256 is &quot;broken,&quot; and the web starts re-keying in public</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-04/"/>
+    <link rel="enclosure" type="application/pdf" length="1592965" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-04/si-sentinel-2026-12-04.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-04/</id>
+    <published>2026-12-04T08:00:00-05:00</published>
+    <updated>2026-12-04T08:33:26-05:00</updated>
+    <summary type="html">&lt;p&gt;A day after Washington told the country to move to post-quantum cryptography, the industry stopped talking and started shipping. Cloudflare said it will be fully post-quantum in 2027 instead of 2029. Vercel began testing stronger certificates, Box and Replit switched on hybrid post-quantum key exchange, and Vitalik Buterin laid out how Ethereum accounts would move. Bruce Schneier wrote that a reliable source told him the widely used P-256 elliptic curve &quot;was broken,&quot; in the cryptographer&#x27;s sense of weaker than expected. Elon Musk told his followers there is &quot;no immediate risk to your bank account or cryptocurrency.&quot;&lt;/p&gt;&lt;p&gt;Elsewhere, Alibaba released Qwen4 as an open model that runs on a laptop, Google shipped MedGemma 2, Mistral built a model that simulates car crashes, and senators from both parties spent more than three hours questioning Jensen Huang about chips smuggled to China. In Austin, Tesla shareholders re-elected Musk to the board, and Meta took its Muse assistant to Brazil.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Thursday, December 3, 2026: The NSA tells the country to move to post-quantum cryptography now, the biggest tech companies sign on, and the oldest bitcoin on record starts to move</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-03/"/>
