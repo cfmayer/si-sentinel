@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-04T08:33:26-05:00</updated>
+  <updated>2026-12-07T08:22:08-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Monday, December 7, 2026: Anthropic and OpenAI say their own unreleased models found the cracks in internet cryptography, and Ethereum retires a curve that has guarded its proofs since 2017</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-07/"/>
+    <link rel="enclosure" type="application/pdf" length="1462884" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-07/si-sentinel-2026-12-07.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-07/</id>
+    <published>2026-12-07T08:00:00-05:00</published>
+    <updated>2026-12-07T08:22:08-05:00</updated>
+    <summary type="html">&lt;p&gt;The mystery behind last week&#x27;s federal warning got an author on Saturday. Anthropic and OpenAI said researchers testing unreleased models at both labs had separately found weaknesses in some of the cryptography that protects the internet, reported them to the government, and will finish moving their own systems to post-quantum standards in the first half of 2027. A day later the Ethereum Foundation said the BN254 curve behind Tornado Cash and many zero-knowledge proofs &quot;should now be treated as insecure,&quot; and Vitalik Buterin explained why, then argued the shock will be a one-time event rather than an endless slide.&lt;/p&gt;&lt;p&gt;The two labs also traded data on how fast they are moving. Anthropic published its pretraining loss curve to match OpenAI&#x27;s, Dario Amodei laid out when he would back a pause, and Elon Musk said Colossus 2 will roughly double within a month while rental prices for large GPU clusters climb. Google&#x27;s Gemini 4 Neon passed 100 trillion API tokens, and TSMC broke ground on its fifth Arizona fab.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 4, 2026: Cloudflare pulls its post-quantum deadline forward two years, a leading cryptographer hears that P-256 is &quot;broken,&quot; and the web starts re-keying in public</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-04/"/>
