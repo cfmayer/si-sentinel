@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-07T08:22:08-05:00</updated>
+  <updated>2026-12-08T08:26:04-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Tuesday, December 8, 2026: Same models, different harnesses: the wrapper around an AI model became the product, as agents took over security desks, ran small companies and moved into Meta&#x27;s pocket device</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-08/"/>
+    <link rel="enclosure" type="application/pdf" length="1728596" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-08/si-sentinel-2026-12-08.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-08/</id>
+    <published>2026-12-08T08:00:00-05:00</published>
+    <updated>2026-12-08T08:26:04-05:00</updated>
+    <summary type="html">&lt;p&gt;Satya Nadella summed up Monday in nine words: &quot;Same models, different harnesses, and the harness makes the difference.&quot; A Hugging Face leaderboard that holds the model fixed and swaps only the agent software around it put Microsoft&#x27;s Copilot command-line tool in a tie for first, Andrew Ng launched a course on building those harnesses, and Grok Build put its coding agents into the team chat threads where engineers already work. Aravind Srinivas said agents now handle nearly all of Perplexity&#x27;s day-to-day security work, and Meta took its Muse agent to all 27 European Union countries and into cars.&lt;/p&gt;&lt;p&gt;On the research side, Albert Gu&#x27;s group introduced Ark, a single attention layer that decides token by token what is worth remembering exactly, and an Nvidia reinforcement-learning paper won a Best Paper Award at NeurIPS. In Washington, Reuters reported that the National Security Agency is weighing limits on AI-powered cryptography research, and Elon Musk said Starship will launch from Florida for the first time next month.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 7, 2026: Anthropic and OpenAI say their own unreleased models found the cracks in internet cryptography, and Ethereum retires a curve that has guarded its proofs since 2017</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-07/"/>
