@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-09T08:21:50-05:00</updated>
+  <updated>2026-12-10T08:29:08-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Thursday, December 10, 2026: Know your downloader: a bill to register users of open models lands in Congress, and the builders who rely on them push back</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-10/"/>
+    <link rel="enclosure" type="application/pdf" length="2145221" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-10/si-sentinel-2026-12-10.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-10/</id>
+    <published>2026-12-10T08:00:00-05:00</published>
+    <updated>2026-12-10T08:29:08-05:00</updated>
+    <summary type="html">&lt;p&gt;A day after Microsoft asked Washington to make cloud providers verify who is using AI, two House members introduced the TRACE Act, which would require platforms such as Hugging Face and GitHub to register anyone who uploads or downloads powerful AI models and hacking tools built in China and other &quot;countries of concern.&quot; Clément Delangue of Hugging Face urged the industry to start &quot;speaking up&quot; for open-source AI, and Tim Sweeney called the push &quot;regulatory capture, plain and simple.&quot; By evening the incoming Senate Democratic majority had voted to create a joint congressional committee on AI modeled on the 1946 atomic energy panel.&lt;/p&gt;&lt;p&gt;The cryptography scare kept rippling through the stack. Apple joined Chrome in setting March 15, 2027, as the day it stops trusting certificate authorities that use P-256 elliptic-curve keys, Hugging Face switched its Secure Shell (SSH) service to post-quantum keys, and Vitalik Buterin argued Ethereum&#x27;s core data structures should move to 384-bit hashes &quot;for a hundred years.&quot; Google rolled out its Gemini agent to businesses worldwide and signed its first sale of an on-site quantum computer, to the Massachusetts Institute of Technology (MIT); Meta took its Muse assistant to four more markets; and Elon Musk warned that if even Meta struggles to borrow, weaker AI builders have &quot;little hope.&quot;&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 9, 2026: Drawing lines around the frontier: Anthropic fenced off code-breaking math, Microsoft asked Congress for hard limits and California&#x27;s new bills drew a welcome from Dario Amodei</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-09/"/>
