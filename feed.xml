@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-10T08:29:08-05:00</updated>
+  <updated>2026-12-11T08:30:46-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Friday, December 11, 2026: Anthropic raises its own risk ratings on the day TIME crowns its chief executive, and the builders turn on the idea of one big lab</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-11/"/>
+    <link rel="enclosure" type="application/pdf" length="1417922" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-11/si-sentinel-2026-12-11.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-11/</id>
+    <published>2026-12-11T08:00:00-05:00</published>
+    <updated>2026-12-11T08:30:46-05:00</updated>
+    <summary type="html">&lt;p&gt;TIME named Dario Amodei its 2026 Person of the Year on Thursday, and hours later his company published two updates to its August Risk Report: the catastrophic risk from AI that automates its own research is now &quot;uncertain&quot; rather than &quot;low,&quot; and its newest internal system, called Model 7, is capable enough that Anthropic says it could not reliably detect a rogue internal deployment. Amodei&#x27;s interviews for the cover and for 60 Minutes drew more heat than the report did. Nvidia&#x27;s Bryan Catanzaro defended his company&#x27;s grasp of AI, and Tim Sweeney, Lina Khan and Igor Babuschkin attacked the notion, which Amodei called worth considering, of merging the leading AI companies into one.&lt;/p&gt;&lt;p&gt;Washington supplied the rest. Builders from John Carmack to Tobi Lütke rallied against bills that would register downloaders of open models or block the release of model weights, and Jensen Huang told the House Intelligence Committee that Nvidia will keep ownership of systems it supplies to regional clouds. On the product side, Meta&#x27;s Muse Ember 1.1 climbed to No. 2 on OpenRouter, Microsoft priced a frontier-class coding model at about a tenth of its rival, Google DeepMind released AlphaFold Kinome, and Tesla&#x27;s Cybercab began carrying riders in Miami for $5.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Thursday, December 10, 2026: Know your downloader: a bill to register users of open models lands in Congress, and the builders who rely on them push back</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-10/"/>
