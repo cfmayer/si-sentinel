@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-11T08:30:46-05:00</updated>
+  <updated>2026-12-14T08:27:44-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Monday, December 14, 2026: OpenAI ships GPT-6.3 Astra and posts a claimed proof of Schanuel&#x27;s conjecture, as the fight over who controls AI spreads from Washington to Sacramento</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-14/"/>
+    <link rel="enclosure" type="application/pdf" length="912684" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-14/si-sentinel-2026-12-14.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-14/</id>
+    <published>2026-12-14T08:00:00-05:00</published>
+    <updated>2026-12-14T08:27:44-05:00</updated>
+    <summary type="html">&lt;p&gt;OpenAI released GPT-6.3 Astra at 2:11 p.m. EST Friday, weeks after a predecessor that users found hard to work with. &quot;Please forgive us for the last model. We are so back,&quot; Sam Altman wrote. Builders spent the weekend stress-testing it. On Saturday OpenAI added manuscripts to its public math repository claiming a proof of Schanuel&#x27;s conjecture, a central open problem about the numbers e and π, and a Massachusetts Institute of Technology mathematician&#x27;s independent run of the accompanying Lean proofs reported every check passing.&lt;/p&gt;&lt;p&gt;The policy fight kept pace. Tim Sweeney led builders against a draft federal bill that would make frontier developers strictly liable for harms from their models and against reported talks on a &quot;soft nationalization&quot; of the top labs. California&#x27;s governor ordered agencies to prepare for caps on self-improving AI, and Vitalik Buterin endorsed limits on how much compute labs can spend advancing capabilities. Elsewhere, Anthropic co-founder Tom Brown pledged a share of the company to nearly 20 million American children, SpaceX fired the Super Heavy booster for Starship&#x27;s next flight, and Hugging Face began shipping its first Microduck robots.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 11, 2026: Anthropic raises its own risk ratings on the day TIME crowns its chief executive, and the builders turn on the idea of one big lab</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-11/"/>
