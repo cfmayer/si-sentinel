@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-14T08:27:44-05:00</updated>
+  <updated>2026-12-15T08:29:21-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Tuesday, December 15, 2026: Software that drives the computer: OpenAI, Google and Grok Bot ship agents that act on their own, as Congress clears the way for supersonic flight</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-15/"/>
+    <link rel="enclosure" type="application/pdf" length="714121" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-15/si-sentinel-2026-12-15.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-15/</id>
+    <published>2026-12-15T08:00:00-05:00</published>
+    <updated>2026-12-15T08:29:21-05:00</updated>
+    <summary type="html">&lt;p&gt;Monday was a day of agents that act on their own. OpenAI released Skydive, which watches a Mac screen and clicks, types and navigates &quot;at the speed of thought&quot; on spoken or typed instructions, and folded ChatGPT&#x27;s separate Work tab into ordinary chat. Google began rolling out a free Gemini agent that runs errands in the background from one continuous conversation. Grok Bot learned to build, host and publish web apps with a database and sign-in. Builders who spent a decade on computer-use research said the problem had finally given way.&lt;/p&gt;&lt;p&gt;The labs also spoke about limits. OpenAI published its thinking on keeping AI capabilities within reach of human understanding, Anthropic thanked SecureBio for an outside review of its biological-risk report, and Mustafa Suleyman called for a &quot;bright line&quot; against agents built to evade shutdown. In Washington, the House sent the Supersonic Aviation Modernization Act to the president, and Tim Sweeney pushed back on a new China chip-export bill and California&#x27;s AI shutoff order. SpaceX said Starship&#x27;s next flight will try to catch both the booster and the ship.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Monday, December 14, 2026: OpenAI ships GPT-6.3 Astra and posts a claimed proof of Schanuel&#x27;s conjecture, as the fight over who controls AI spreads from Washington to Sacramento</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-14/"/>
