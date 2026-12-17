@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-16T08:29:53-05:00</updated>
+  <updated>2026-12-17T08:32:35-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Thursday, December 17, 2026: Google gives defenders a dedicated cyber model, Meta takes the top of the video boards, and Perplexity shows agent teams beating longer thinking</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-17/"/>
+    <link rel="enclosure" type="application/pdf" length="991958" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-17/si-sentinel-2026-12-17.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-17/</id>
+    <published>2026-12-17T08:00:00-05:00</published>
+    <updated>2026-12-17T08:32:35-05:00</updated>
+    <summary type="html">&lt;p&gt;Wednesday was a day of specialized models. Google DeepMind introduced Gemini Titanium, a cybersecurity model trained separately from Gemini that early testers used to find more than 100 zero-day flaws, and is offering it only to vetted partners. Perplexity followed that afternoon with Guardian 1 Decider, a cheap detection model for logs and agent sessions, while Michael Dell warned that much industrial network hardware cannot be patched at all and Vitalik Buterin said Ethereum&#x27;s move to quantum- and AI-safe cryptography is on track.&lt;/p&gt;&lt;p&gt;Mark Zuckerberg and Alexandr Wang launched Muse Video 2 and Muse Image 2, which went straight to first place on the Arena and Artificial Analysis video leaderboards. Perplexity open-sourced Hydra 1 Flash, a research model trained with multi-agent reinforcement learning (RL) that found adding agents beats adding reasoning tokens, a day after Anthropic reported that agent hours at the company have grown about 500-fold. Elon Musk read that report as a bandwidth story for Starlink. In the physical world, Blake Scholl&#x27;s Boom machined its first production turbine part, and Gwynne Shotwell thanked Louisiana for hosting the planned Starbase Louisiana.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Wednesday, December 16, 2026: Builders rally for open models as Anthropic asks for evaluators inside the labs, and Google ships music, decision and science tools in one day</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-16/"/>
