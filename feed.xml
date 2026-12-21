@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-18T08:22:42-05:00</updated>
+  <updated>2026-12-21T08:29:08-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Monday, December 21, 2026: Anthropic moves to block Claude from pretraining research, OpenAI posts a claimed Birch and Swinnerton-Dyer proof, and Google ships Gemini Helium</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-21/"/>
+    <link rel="enclosure" type="application/pdf" length="1219713" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-21/si-sentinel-2026-12-21.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-21/</id>
+    <published>2026-12-21T08:00:00-05:00</published>
+    <updated>2026-12-21T08:29:08-05:00</updated>
+    <summary type="html">&lt;p&gt;The weekend&#x27;s sharpest argument was about who gets to use frontier models to build the next frontier models. Late Friday, Anthropic co-founder Sam McCandlish said that starting with its next Opus model, Claude will block research on large language model (LLM) pretraining, while Anthropic&#x27;s own research models stay unrestricted. Elon Musk, Yann LeCun, Tim Sweeney, Clément Delangue, François Chollet, Arthur Mensch and Thomas Wolf objected, arguing the limits punish legitimate researchers and concentrate capability.&lt;/p&gt;&lt;p&gt;On Saturday evening, Sam Altman posted a link to a manuscript claiming a proof of the rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over the rational numbers, and Noam Brown wrote that LLMs have now solved three Millennium Prize problems in about three months. The claim has not yet been independently verified. Earlier, on Friday, Google released Gemini Helium, Meta released the open-weight Muse Glimmer 1.5, and OpenAI brought its Skydive computer-use interface to Windows. Over the weekend Elon Musk tied Grok Bot usage limits to letting Grok learn from failures, and SpaceX scrubbed Starship Flight 16 on Sunday after a leak in its ground propellant system.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Friday, December 18, 2026: Anthropic opens a $100 million biology catalog, xAI maps its Grok 4.8 through 3.6T release line, and coding agents go multi-machine</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-18/"/>
