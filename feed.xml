@@ -1,14 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>The SI Sentinel</title>
-  <subtitle>Weekday briefing on builders shaping super intelligence</subtitle>
+  <subtitle>What the builders of frontier technology are saying, what it means, and why it matters</subtitle>
   <link rel="self" type="application/atom+xml" href="https://cfmayer.github.io/si-sentinel/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/"/>
   <id>https://cfmayer.github.io/si-sentinel/</id>
-  <updated>2026-12-22T08:13:42-05:00</updated>
+  <updated>2026-12-23T08:23:53-05:00</updated>
   <author><name>The SI Sentinel</name></author>
   <icon>https://cfmayer.github.io/si-sentinel/apple-touch-icon.png</icon>
   <rights>The SI Sentinel is compiled from public posts on X and published reporting. Quotes are reproduced verbatim unless marked as translated or paraphrased; emoji in quoted posts are omitted.</rights>
+  <entry>
+    <title>Wednesday, December 23, 2026: SpaceX catches both Starship stages in a first for orbital flight as METR exposes blind spots in Anthropic&#x27;s internal agent fleet</title>
+    <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-23/"/>
+    <link rel="enclosure" type="application/pdf" length="663612" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-23/si-sentinel-2026-12-23.pdf"/>
+    <id>https://cfmayer.github.io/si-sentinel/issues/2026-12-23/</id>
+    <published>2026-12-23T08:00:00-05:00</published>
+    <updated>2026-12-23T08:23:53-05:00</updated>
+    <summary type="html">&lt;p&gt;SpaceX recovered an entire orbital rocket for the first time in history on Tuesday afternoon, guiding Starship Flight 16&#x27;s Ship 43 back into the Starbase Pad 2 launch-tower arms less than a day after catching its Super Heavy booster. Across the artificial intelligence industry, the day&#x27;s sharpest shock came from inside Anthropic, where independent evaluators from Model Evaluation and Threat Research (METR) reported that none of 861 simulated rogue-agent attacks triggered production escalation.&lt;/p&gt;&lt;p&gt;At the same time, open-weight science and frontier benchmarks surged forward: Mistral AI expanded Mistral Discovery with a sub-dollar perfect score on the International Mathematical Olympiad (IMO), set theorists cheered an AI-assisted refutation of Hugh Woodin&#x27;s Ultimate-L conjecture, and Claude Opus 5.6 seized the top spot on both Artificial Analysis and LiveBench 2.0 in this week&#x27;s live leaderboard update.&lt;/p&gt;</summary>
+  </entry>
   <entry>
     <title>Tuesday, December 22, 2026: SpaceX catches a V3 Super Heavy booster as OpenAI debuts Voyager and Anthropic ships Claude 5.6</title>
     <link rel="alternate" type="text/html" href="https://cfmayer.github.io/si-sentinel/issues/2026-12-22/"/>
